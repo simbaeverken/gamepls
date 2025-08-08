@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Книга — Английский календарь Еркена</title>
+<link rel="stylesheet" href="../css/style.css">
+<script defer src="../js/main.js"></script>
+</head>
+<body class="page orange-theme">
+  <header class="topbar glass">
+    <a class="back" href="../pages/menu.html">⬅ Меню</a>
+    <div class="brand">📖 Книга</div>
+  </header>
+  <main class="content">
+    <h2>Книга календаря — коллекция карточек</h2>
+    <div class="collection-grid" id="collection-grid"></div>
+    <p class="muted small">Собери все 10 карточек, чтобы открыть секретный бонус.</p>
+  </main>
+<script>
+const grid = document.getElementById('collection-grid');
+for(let i=1;i<=10;i++){
+  const div = document.createElement('div');
+  div.className='card-col';
+  const unlocked = localStorage.getItem('ec_level'+i+'_done')==='1';
+  div.innerHTML = `<strong>Карточка ${i}</strong><p>${unlocked? 'Открыто: мини-инфо о карточке '+i : 'Закрыто — пройди уровень '+i}</p>`;
+  grid.appendChild(div);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,759 @@
+{
+  "levels": [
+    {
+      "level": 1,
+      "questions": [
+        {
+          "type": "truefalse",
+          "text": "От 'octo' — восемь.",
+          "answer": "true"
+        },
+        {
+          "type": "match",
+          "text": "Соотнеси месяц и его происхождение",
+          "pairs": [
+            [
+              "March",
+              "Назван в честь бога войны Марса"
+            ],
+            [
+              "November",
+              "От 'novem' — девять"
+            ],
+            [
+              "January",
+              "Первый месяц года"
+            ]
+          ]
+        },
+        {
+          "type": "match",
+          "text": "Соотнеси месяц и его происхождение",
+          "pairs": [
+            [
+              "January",
+              "Первый месяц года"
+            ],
+            [
+              "May",
+              "Назван в честь богини Майи"
+            ],
+            [
+              "June",
+              "Назван в честь Юноны, жены Юпитера"
+            ]
+          ]
+        },
+        {
+          "type": "match",
+          "text": "Соотнеси месяц и его происхождение",
+          "pairs": [
+            [
+              "May",
+              "Назван в честь богини Майи"
+            ],
+            [
+              "January",
+              "Первый месяц года"
+            ],
+            [
+              "July",
+              "Назван в честь Юлия Цезаря"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "text": "Как переводится April?",
+          "choices": [
+            "December",
+            "April",
+            "July",
+            "February"
+          ],
+          "answer": "April"
+        },
+        {
+          "type": "match",
+          "text": "Соотнеси месяц и его происхождение",
+          "pairs": [
+            [
+              "October",
+              "От 'octo' — восемь"
+            ],
+            [
+              "August",
+              "Назван в честь императора Августа"
+            ],
+            [
+              "February",
+              "Происходит от латинского 'februarius' — месяц очищения"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "questions": [
+        {
+          "type": "truefalse",
+          "text": "Это неверное утверждение про месяц.",
+          "answer": "false"
+        },
+        {
+          "type": "mcq",
+          "text": "Как переводится April?",
+          "choices": [
+            "October",
+            "August",
+            "September",
+            "April"
+          ],
+          "answer": "April"
+        },
+        {
+          "type": "mcq",
+          "text": "Как переводится July?",
+          "choices": [
+            "April",
+            "February",
+            "March",
+            "July"
+          ],
+          "answer": "July"
+        },
+        {
+          "type": "image",
+          "text": "Что изображено на картинке?",
+          "img": "images/img10.jpg",
+          "choices": [
+            "July",
+            "March",
+            "August",
+            "May"
+          ],
+          "answer": "March"
+        },
+        {
+          "type": "image",
+          "text": "Что изображено на картинке?",
+          "img": "images/img1.jpg",
+          "choices": [
+            "October",
+            "February",
+            "November",
+            "April"
+          ],
+          "answer": "November"
+        },
+        {
+          "type": "truefalse",
+          "text": "Назван в честь Юноны, жены Юпитера.",
+          "answer": "true"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "Как переводится December?",
+          "choices": [
+            "July",
+            "June",
+            "September",
+            "December"
+          ],
+          "answer": "December"
+        },
+        {
+          "type": "mcq",
+          "text": "Как переводится May?",
+          "choices": [
+            "May",
+            "September",
+            "February",
+            "December"
+          ],
+          "answer": "May"
+        },
+        {
+          "type": "mcq",
+          "text": "Как переводится July?",
+          "choices": [
+            "February",
+            "August",
+            "July",
+            "April"
+          ],
+          "answer": "July"
+        },
+        {
+          "type": "image",
+          "text": "Что изображено на картинке?",
+          "img": "images/img3.jpg",
+          "choices": [
+            "January",
+            "November",
+            "October",
+            "September"
+          ],
+          "answer": "November"
+        },
+        {
+          "type": "image",
+          "text": "Что изображено на картинке?",
+          "img": "images/img4.jpg",
+          "choices": [
+            "October",
+            "January",
+            "November",
+            "April"
+          ],
+          "answer": "April"
+        },
+        {
+          "type": "image",
+          "text": "Что изображено на картинке?",
+          "img": "images/img5.jpg",
+          "choices": [
+            "October",
+            "August",
+            "November",
+            "June"
+          ],
+          "answer": "August"
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "questions": [
+        {
+          "type": "truefalse",
+          "text": "От 'decem' — десять.",
+          "answer": "true"
+        },
+        {
+          "type": "match",
+          "text": "Соотнеси месяц и его происхождение",
+          "pairs": [
+            [
+              "February",
+              "Происходит от латинского 'februarius' — месяц очищения"
+            ],
+            [
+              "June",
+              "Назван в честь Юноны, жены Юпитера"
+            ],
+            [
+              "November",
+              "От 'novem' — девять"
+            ]
+          ]
+        },
+        {
+          "type": "truefalse",
+          "text": "Происходит от латинского 'februarius' — месяц очищения.",
+          "answer": "true"
+        },
+        {
+          "type": "truefalse",
+          "text": "Это неверное утверждение про месяц.",
+          "answer": "false"
+        },
+        {
+          "type": "match",
+          "text": "Соотнеси месяц и его происхождение",
+          "pairs": [
+            [
+              "September",
+              "От латинского 'septem' — семь (в старом римском календаре)"
+            ],
+            [
+              "February",
+              "Происходит от латинского 'februarius' — месяц очищения"
+            ],
+            [
+              "December",
+              "От 'decem' — десять"
+            ]
+          ]
+        },
+        {
+          "type": "truefalse",
+          "text": "Назван в честь бога войны Марса.",
+          "answer": "true"
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "questions": [
+        {
+          "type": "truefalse",
+          "text": "Это неверное утверждение про месяц.",
+          "answer": "false"
+        },
+        {
+          "type": "match",
+          "text": "Соотнеси месяц и его происхождение",
+          "pairs": [
+            [
+              "April",
+              "Возможно от латинского 'aperire' — 'открываться' (весна)"
+            ],
+            [
+              "May",
+              "Назван в честь богини Майи"
+            ],
+            [
+              "March",
+              "Назван в честь бога войны Марса"
+            ]
+          ]
+        },
+        {
+          "type": "image",
+          "text": "Что изображено на картинке?",
+          "img": "images/img8.jpg",
+          "choices": [
+            "November",
+            "December",
+            "March",
+            "July"
+          ],
+          "answer": "July"
+        },
+        {
+          "type": "truefalse",
+          "text": "Это неверное утверждение про месяц.",
+          "answer": "false"
+        },
+        {
+          "type": "truefalse",
+          "text": "Первый месяц года. Назван в честь Януса — римского бога дверей и новых начал.",
+          "answer": "true"
+        },
+        {
+          "type": "truefalse",
+          "text": "От 'decem' — десять.",
+          "answer": "true"
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "questions": [
+        {
+          "type": "image",
+          "text": "Что изображено на картинке?",
+          "img": "images/img9.jpg",
+          "choices": [
+            "February",
+            "July",
+            "June",
+            "December"
+          ],
+          "answer": "June"
+        },
+        {
+          "type": "truefalse",
+          "text": "Возможно от латинского 'aperire' — 'открываться' (весна).",
+          "answer": "true"
+        },
+        {
+          "type": "truefalse",
+          "text": "Происходит от латинского 'februarius' — месяц очищения.",
+          "answer": "true"
+        },
+        {
+          "type": "match",
+          "text": "Соотнеси месяц и его происхождение",
+          "pairs": [
+            [
+              "September",
+              "От латинского 'septem' — семь (в старом римском календаре)"
+            ],
+            [
+              "August",
+              "Назван в честь императора Августа"
+            ],
+            [
+              "May",
+              "Назван в честь богини Майи"
+            ]
+          ]
+        },
+        {
+          "type": "match",
+          "text": "Соотнеси месяц и его происхождение",
+          "pairs": [
+            [
+              "April",
+              "Возможно от латинского 'aperire' — 'открываться' (весна)"
+            ],
+            [
+              "August",
+              "Назван в честь императора Августа"
+            ],
+            [
+              "July",
+              "Назван в честь Юлия Цезаря"
+            ]
+          ]
+        },
+        {
+          "type": "truefalse",
+          "text": "Первый месяц года. Назван в честь Януса — римского бога дверей и новых начал.",
+          "answer": "true"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "Как переводится September?",
+          "choices": [
+            "June",
+            "November",
+            "December",
+            "September"
+          ],
+          "answer": "September"
+        },
+        {
+          "type": "match",
+          "text": "Соотнеси месяц и его происхождение",
+          "pairs": [
+            [
+              "December",
+              "От 'decem' — десять"
+            ],
+            [
+              "March",
+              "Назван в честь бога войны Марса"
+            ],
+            [
+              "November",
+              "От 'novem' — девять"
+            ]
+          ]
+        },
+        {
+          "type": "truefalse",
+          "text": "Первый месяц года. Назван в честь Януса — римского бога дверей и новых начал.",
+          "answer": "true"
+        },
+        {
+          "type": "image",
+          "text": "Что изображено на картинке?",
+          "img": "images/img5.jpg",
+          "choices": [
+            "September",
+            "June",
+            "August",
+            "July"
+          ],
+          "answer": "September"
+        },
+        {
+          "type": "mcq",
+          "text": "Как переводится November?",
+          "choices": [
+            "November",
+            "March",
+            "December",
+            "April"
+          ],
+          "answer": "November"
+        },
+        {
+          "type": "truefalse",
+          "text": "Назван в честь бога войны Марса.",
+          "answer": "true"
+        }
+      ]
+    },
+    {
+      "level": 8,
+      "questions": [
+        {
+          "type": "match",
+          "text": "Соотнеси месяц и его происхождение",
+          "pairs": [
+            [
+              "April",
+              "Возможно от латинского 'aperire' — 'открываться' (весна)"
+            ],
+            [
+              "December",
+              "От 'decem' — десять"
+            ],
+            [
+              "November",
+              "От 'novem' — девять"
+            ]
+          ]
+        },
+        {
+          "type": "match",
+          "text": "Соотнеси месяц и его происхождение",
+          "pairs": [
+            [
+              "July",
+              "Назван в честь Юлия Цезаря"
+            ],
+            [
+              "April",
+              "Возможно от латинского 'aperire' — 'открываться' (весна)"
+            ],
+            [
+              "December",
+              "От 'decem' — десять"
+            ]
+          ]
+        },
+        {
+          "type": "match",
+          "text": "Соотнеси месяц и его происхождение",
+          "pairs": [
+            [
+              "August",
+              "Назван в честь императора Августа"
+            ],
+            [
+              "March",
+              "Назван в честь бога войны Марса"
+            ],
+            [
+              "September",
+              "От латинского 'septem' — семь (в старом римском календаре)"
+            ]
+          ]
+        },
+        {
+          "type": "match",
+          "text": "Соотнеси месяц и его происхождение",
+          "pairs": [
+            [
+              "April",
+              "Возможно от латинского 'aperire' — 'открываться' (весна)"
+            ],
+            [
+              "May",
+              "Назван в честь богини Майи"
+            ],
+            [
+              "December",
+              "От 'decem' — десять"
+            ]
+          ]
+        },
+        {
+          "type": "match",
+          "text": "Соотнеси месяц и его происхождение",
+          "pairs": [
+            [
+              "May",
+              "Назван в честь богини Майи"
+            ],
+            [
+              "September",
+              "От латинского 'septem' — семь (в старом римском календаре)"
+            ],
+            [
+              "July",
+              "Назван в честь Юлия Цезаря"
+            ]
+          ]
+        },
+        {
+          "type": "truefalse",
+          "text": "Это неверное утверждение про месяц.",
+          "answer": "false"
+        }
+      ]
+    },
+    {
+      "level": 9,
+      "questions": [
+        {
+          "type": "image",
+          "text": "Что изображено на картинке?",
+          "img": "images/img8.jpg",
+          "choices": [
+            "July",
+            "January",
+            "May",
+            "June"
+          ],
+          "answer": "July"
+        },
+        {
+          "type": "truefalse",
+          "text": "Назван в честь императора Августа.",
+          "answer": "true"
+        },
+        {
+          "type": "match",
+          "text": "Соотнеси месяц и его происхождение",
+          "pairs": [
+            [
+              "October",
+              "От 'octo' — восемь"
+            ],
+            [
+              "September",
+              "От латинского 'septem' — семь (в старом римском календаре)"
+            ],
+            [
+              "December",
+              "От 'decem' — десять"
+            ]
+          ]
+        },
+        {
+          "type": "match",
+          "text": "Соотнеси месяц и его происхождение",
+          "pairs": [
+            [
+              "August",
+              "Назван в честь императора Августа"
+            ],
+            [
+              "September",
+              "От латинского 'septem' — семь (в старом римском календаре)"
+            ],
+            [
+              "February",
+              "Происходит от латинского 'februarius' — месяц очищения"
+            ]
+          ]
+        },
+        {
+          "type": "match",
+          "text": "Соотнеси месяц и его происхождение",
+          "pairs": [
+            [
+              "June",
+              "Назван в честь Юноны, жены Юпитера"
+            ],
+            [
+              "April",
+              "Возможно от латинского 'aperire' — 'открываться' (весна)"
+            ],
+            [
+              "December",
+              "От 'decem' — десять"
+            ]
+          ]
+        },
+        {
+          "type": "match",
+          "text": "Соотнеси месяц и его происхождение",
+          "pairs": [
+            [
+              "May",
+              "Назван в честь богини Майи"
+            ],
+            [
+              "February",
+              "Происходит от латинского 'februarius' — месяц очищения"
+            ],
+            [
+              "March",
+              "Назван в честь бога войны Марса"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "questions": [
+        {
+          "type": "truefalse",
+          "text": "Назван в честь императора Августа.",
+          "answer": "true"
+        },
+        {
+          "type": "image",
+          "text": "Что изображено на картинке?",
+          "img": "images/img2.jpg",
+          "choices": [
+            "November",
+            "December",
+            "June",
+            "August"
+          ],
+          "answer": "June"
+        },
+        {
+          "type": "match",
+          "text": "Соотнеси месяц и его происхождение",
+          "pairs": [
+            [
+              "April",
+              "Возможно от латинского 'aperire' — 'открываться' (весна)"
+            ],
+            [
+              "September",
+              "От латинского 'septem' — семь (в старом римском календаре)"
+            ],
+            [
+              "May",
+              "Назван в честь богини Майи"
+            ]
+          ]
+        },
+        {
+          "type": "image",
+          "text": "Что изображено на картинке?",
+          "img": "images/img4.jpg",
+          "choices": [
+            "March",
+            "June",
+            "October",
+            "November"
+          ],
+          "answer": "October"
+        },
+        {
+          "type": "match",
+          "text": "Соотнеси месяц и его происхождение",
+          "pairs": [
+            [
+              "January",
+              "Первый месяц года"
+            ],
+            [
+              "June",
+              "Назван в честь Юноны, жены Юпитера"
+            ],
+            [
+              "July",
+              "Назван в честь Юлия Цезаря"
+            ]
+          ]
+        },
+        {
+          "type": "image",
+          "text": "Что изображено на картинке?",
+          "img": "images/img6.jpg",
+          "choices": [
+            "May",
+            "December",
+            "February",
+            "January"
+          ],
+          "answer": "February"
+        }
+      ]
+    }
+  ]
+}

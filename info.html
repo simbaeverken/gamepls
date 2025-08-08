@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Информация — Английский календарь Еркена</title>
+<link rel="stylesheet" href="../css/style.css">
+<script defer src="../js/main.js"></script>
+</head>
+<body class="page orange-theme">
+  <header class="topbar glass">
+    <a class="back" href="../pages/menu.html">⬅ Меню</a>
+    <div class="brand">📚 Информация</div>
+  </header>
+  <main class="content">
+    <h2 id="info-heading">Что значит каждый месяц и день?</h2>
+    <section aria-label="Месяцы" class="cards-row" id="months-row"></section>
+    <hr>
+    <section aria-label="Дни недели" class="cards-row" id="days-row"></section>
+    <p class="credit">Сайт создан Симбаевым Еркеном</p>
+  </main>
+
+  <div id="popup" class="popup hidden" role="dialog" aria-hidden="true">
+    <div class="popup-inner">
+      <button class="close" onclick="closePopup()">✕</button>
+      <div id="popup-content"></div>
+    </div>
+  </div>
+
+<script>
+fetch('../data/months.json').then(r=>r.json()).then(data=>{
+  const row = document.getElementById('months-row');
+  data.forEach(m=>{
+    const art = document.createElement('article');
+    art.className='info-card';
+    art.onclick = ()=> showPopup(m.name, m.desc + (m.image?'<br/><img src="../'+m.image+'" style="max-width:100%;margin-top:8px;border-radius:8px">':'' ));
+    art.innerHTML = `<h3>${m.name}</h3><p class="muted small">Нажми — чтобы узнать больше</p>`;
+    row.appendChild(art);
+  });
+});
+fetch('../data/days.json').then(r=>r.json()).then(data=>{
+  const row = document.getElementById('days-row');
+  data.forEach(d=>{
+    const art = document.createElement('article');
+    art.className='info-card';
+    art.onclick = ()=> showPopup(d.name, d.desc);
+    art.innerHTML = `<h3>${d.name}</h3><p class="muted small">Нажми — чтобы узнать больше</p>`;
+    row.appendChild(art);
+  });
+});
+</script>
+</body>
+</html>

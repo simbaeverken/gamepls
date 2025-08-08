@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Чат-бот — Английский календарь Еркена</title>
+<link rel="stylesheet" href="../css/style.css">
+<script defer src="../js/main.js"></script>
+<script defer src="../js/bot.js"></script>
+</head>
+<body class="page orange-theme">
+  <header class="topbar glass">
+    <a class="back" href="../pages/menu.html">⬅ Меню</a>
+    <div class="brand">🤖 Чат-бот</div>
+  </header>
+
+  <main class="content chat-wrap">
+    <div class="bot-mode glass" style="padding:10px; margin-bottom:10px;">
+      <label><input type="radio" name="botmode" value="builtin" checked> Встроенный бот (без ключа)</label>
+      <label style="margin-left:10px;"><input type="radio" name="botmode" value="openai"> Использовать OpenAI (вставь ключ)</label>
+      <input id="openai-key" placeholder="Вставь OpenAI API key сюда" style="margin-left:8px; padding:6px;">
+      <button onclick="saveApiKey()">Сохранить ключ (опционально)</button>
+      <div class="small muted">Если ты не хочешь вставлять ключ — используй встроенный режим.</div>
+    </div>
+
+    <div id="chat" class="chat-box" aria-live="polite"></div>
+    <div class="chat-input">
+      <input id="user-input" placeholder="Напиши вопрос о календаре..." onkeydown="if(event.key==='Enter') sendMessage()">
+      <button onclick="sendMessage()">Отправить</button>
+    </div>
+  </main>
+</body>
+</html>

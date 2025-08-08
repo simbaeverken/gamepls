@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Monday",
+    "desc": "День Луны (Moon's day)."
+  },
+  {
+    "name": "Tuesday",
+    "desc": "День, названный в честь бога Tiw."
+  },
+  {
+    "name": "Wednesday",
+    "desc": "День, названный в честь Woden (Odin)."
+  },
+  {
+    "name": "Thursday",
+    "desc": "День Тора (Thor's day)."
+  },
+  {
+    "name": "Friday",
+    "desc": "День богини Фригг."
+  },
+  {
+    "name": "Saturday",
+    "desc": "День Сатурна (Saturn's day)."
+  },
+  {
+    "name": "Sunday",
+    "desc": "День Солнца (Sun's day)."
+  }
+]

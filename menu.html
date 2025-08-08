@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Меню — Английский календарь Еркена</title>
+<link rel="stylesheet" href="../css/style.css">
+<script defer src="../js/main.js"></script>
+</head>
+<body class="page orange-theme">
+<header class="topbar glass">
+  <div class="brand">📅 <span id="site-name">Английский календарь</span></div>
+  <div class="lang-switch">
+    <button class="small-btn" onclick="chooseLanguage('en')">EN</button>
+    <button class="small-btn" onclick="chooseLanguage('kk')">KZ</button>
+    <button class="small-btn" onclick="chooseLanguage('ru')">RU</button>
+  </div>
+</header>
+
+<main class="menu-grid" aria-label="Главное меню">
+  <a class="menu-card" href="../pages/info.html"><div class="emoji">📚</div><div class="label" id="menu-info">Информация</div></a>
+  <a class="menu-card" href="../pages/bot.html"><div class="emoji">🤖</div><div class="label" id="menu-bot">Чат-бот</div></a>
+  <a class="menu-card" href="../pages/game.html"><div class="emoji">🎯</div><div class="label" id="menu-game">Игра</div></a>
+  <a class="menu-card" href="../pages/book.html"><div class="emoji">📖</div><div class="label" id="menu-book">Книга</div></a>
+</main>
+
+<footer class="foot glass">
+  <small id="credit">Сайт создан Симбаевым Еркеном</small>
+</footer>
+</body>
+</html>

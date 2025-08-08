@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Игра — Английский календарь Еркена</title>
+<link rel="stylesheet" href="../css/style.css">
+<script defer src="../js/main.js"></script>
+<script defer src="../js/game.js"></script>
+</head>
+<body class="page orange-theme">
+  <header class="topbar glass">
+    <a class="back" href="../pages/menu.html">⬅ Меню</a>
+    <div class="brand">🎯 Игра</div>
+  </header>
+  <main class="content">
+    <div class="game-card">
+      <h3 id="lvl-title">Уровень <span id="level-number">1</span></h3>
+      <div style="display:flex;gap:12px;align-items:center;margin-top:8px">
+        <div id="timer" class="timer">30</div>
+        <div class="muted" id="q-type">Тип: —</div>
+      </div>
+      <div id="question" class="question" style="margin-top:12px">...</div>
+      <div id="media" style="margin-top:12px"></div>
+      <div id="answers" class="answers"></div>
+      <div id="game-result" style="margin-top:12px"></div>
+      <div class="lives" id="lives">❤❤❤</div>
+    </div>
+    <div style="margin-top:18px; font-size:13px;" class="muted">Типы вопросов: выбор, картинка, правда/ложь, сопоставление.</div>
+  </main>
+</body>
+</html>

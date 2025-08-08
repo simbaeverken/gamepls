@@ -1,0 +1,62 @@
+[
+  {
+    "name": "January",
+    "desc": "Первый месяц года. Назван в честь Януса — римского бога дверей и новых начал.",
+    "image": "images/img1.jpg"
+  },
+  {
+    "name": "February",
+    "desc": "Происходит от латинского 'februarius' — месяц очищения.",
+    "image": "images/img2.jpg"
+  },
+  {
+    "name": "March",
+    "desc": "Назван в честь бога войны Марса.",
+    "image": "images/img3.jpg"
+  },
+  {
+    "name": "April",
+    "desc": "Возможно от латинского 'aperire' — 'открываться' (весна).",
+    "image": "images/img4.jpg"
+  },
+  {
+    "name": "May",
+    "desc": "Назван в честь богини Майи.",
+    "image": "images/img5.jpg"
+  },
+  {
+    "name": "June",
+    "desc": "Назван в честь Юноны, жены Юпитера.",
+    "image": "images/img6.jpg"
+  },
+  {
+    "name": "July",
+    "desc": "Назван в честь Юлия Цезаря.",
+    "image": "images/img7.jpg"
+  },
+  {
+    "name": "August",
+    "desc": "Назван в честь императора Августа.",
+    "image": "images/img8.jpg"
+  },
+  {
+    "name": "September",
+    "desc": "От латинского 'septem' — семь (в старом римском календаре).",
+    "image": "images/img9.jpg"
+  },
+  {
+    "name": "October",
+    "desc": "От 'octo' — восемь.",
+    "image": "images/img10.jpg"
+  },
+  {
+    "name": "November",
+    "desc": "От 'novem' — девять.",
+    "image": "images/img1.jpg"
+  },
+  {
+    "name": "December",
+    "desc": "От 'decem' — десять.",
+    "image": "images/img2.jpg"
+  }
+]

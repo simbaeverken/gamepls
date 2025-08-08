@@ -1,0 +1,26 @@
+{
+  "ru": {
+    "siteName": "Английский календарь Еркена",
+    "info": "Информация",
+    "bot": "Чат-бот",
+    "game": "Игра",
+    "book": "Книга",
+    "infoHeading": "Что значит каждый месяц и день?"
+  },
+  "en": {
+    "siteName": "Erken's English Calendar",
+    "info": "Information",
+    "bot": "Calendar Bot",
+    "game": "Game",
+    "book": "Book",
+    "infoHeading": "What each month and day means?"
+  },
+  "kk": {
+    "siteName": "Еркеннің ағылшын күнтізбесі",
+    "info": "Ақпарат",
+    "bot": "Бот",
+    "game": "Ойын",
+    "book": "Кітап",
+    "infoHeading": "Әр ай мен күннің мағынасы"
+  }
+}
